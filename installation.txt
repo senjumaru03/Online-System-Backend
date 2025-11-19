@@ -1,0 +1,7 @@
+npm init -y
+
+
+// For mongo db
+npm install mongodb
+npm install express mongoose cors
+
